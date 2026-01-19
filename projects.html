@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Projects - Cambodia Green Campaign</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-leaf"></i>
+                <span>Cambodia Green</span>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                <li><a href="green-tips.html" class="nav-link">Green Tips</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="news.html" class="nav-link">News</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Projects</h1>
+            <p>Discover our environmental initiatives across Cambodia</p>
+        </div>
+    </section>
+
+    <!-- Projects Filter -->
+    <section class="projects-section">
+        <div class="container">
+            <div class="filter-section">
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all">All Projects</button>
+                    <button class="filter-tab" data-filter="tree-planting">Tree-Planting</button>
+                    <button class="filter-tab" data-filter="clean-up">Clean-Up</button>
+                    <button class="filter-tab" data-filter="awareness">Awareness Campaign</button>
+                </div>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid">
+                <!-- Tree Planting Projects -->
+                <div class="project-card" data-category="tree-planting">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=600" alt="Angkor Forest Revival">
+                        <div class="project-badge">Tree-Planting</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Angkor Forest Revival</h3>
+                        <p>Restoring the forests around Angkor Wat with native tree species to preserve this UNESCO heritage site for future generations.</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-tree"></i> 5,000 trees</span>
+                            <span><i class="fas fa-users"></i> 200 volunteers</span>
+                        </div>
+                        <button class="btn btn-primary read-more-btn" data-project="angkor">Read More</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="tree-planting">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=600" alt="Mangrove Restoration">
+                        <div class="project-badge">Tree-Planting</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Mangrove Restoration Project</h3>
+                        <p>Planting mangroves along Cambodia's coastline to protect against erosion and provide habitat for marine life.</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-tree"></i> 3,500 mangroves</span>
+                            <span><i class="fas fa-users"></i> 150 volunteers</span>
+                        </div>
+                        <button class="btn btn-primary read-more-btn" data-project="mangrove">Read More</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="tree-planting">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=600" alt="Urban Green Spaces">
+                        <div class="project-badge">Tree-Planting</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Urban Green Spaces</h3>
+                        <p>Creating green parks and planting shade trees in Phnom Penh to combat urban heat and improve air quality.</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-tree"></i> 2,200 trees</span>
+                            <span><i class="fas fa-users"></i> 180 volunteers</span>
+                        </div>
+                        <button class="btn btn-primary read-more-btn" data-project="urban">Read More</button>
+                    </div>
+                </div>
+
+                <!-- Clean-Up Projects -->
+                <div class="project-card" data-category="clean-up">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?w=600" alt="Coastal Clean Cambodia">
+                        <div class="project-badge">Clean-Up</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Coastal Clean Cambodia</h3>
+                        <p>Monthly beach and coastal cleanup events to protect marine life and keep our beautiful coastlines pristine.</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-trash"></i> 8 tons waste</span>
+                            <span><i class="fas fa-users"></i> 300 volunteers</span>
+                        </div>
+                        <button class="btn btn-primary read-more-btn" data-project="coastal">Read More</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="clean-up">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=600" alt="River Clean-Up">
+                        <div class="project-badge">Clean-Up</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Mekong River Clean-Up</h3>
+                        <p>Removing plastic waste and debris from the Mekong River to protect aquatic ecosystems and water quality.</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-trash"></i> 12 tons waste</span>
+                            <span><i class="fas fa-users"></i> 250 volunteers</span>
+                        </div>
+                        <button class="btn btn-primary read-more-btn" data-project="mekong">Read More</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="clean-up">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1622556498246-755f44ca76f3?w=600" alt="Community Clean Days">
+                        <div class="project-badge">Clean-Up</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Community Clean Days</h3>
+                        <p>Organizing monthly neighborhood cleanup events across Cambodia to promote cleaner, healthier communities.</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-trash"></i> 15 tons waste</span>
+                            <span><i class="fas fa-users"></i> 500 volunteers</span>
+                        </div>
+                        <button class="btn btn-primary read-more-btn" data-project="community">Read More</button>
+                    </div>
+                </div>
+
+                <!-- Awareness Projects -->
+                <div class="project-card" data-category="awareness">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=600" alt="Green Schools">
+                        <div class="project-badge">Awareness</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Green Schools Initiative</h3>
+                        <p>Educational programs teaching students about environmental protection, recycling, and sustainable living practices.</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-school"></i> 50 schools</span>
+                            <span><i class="fas fa-users"></i> 10,000 students</span>
+                        </div>
+                        <button class="btn btn-primary read-more-btn" data-project="schools">Read More</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="awareness">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=600" alt="Zero Plastic Campaign">
+                        <div class="project-badge">Awareness</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Zero Plastic Campaign</h3>
+                        <p>Raising awareness about plastic pollution and promoting reusable alternatives in markets and businesses.</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-store"></i> 200 businesses</span>
+                            <span><i class="fas fa-users"></i> 1,500 participants</span>
+                        </div>
+                        <button class="btn btn-primary read-more-btn" data-project="plastic">Read More</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="awareness">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=600" alt="Climate Action Workshops">
+                        <div class="project-badge">Awareness</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Climate Action Workshops</h3>
+                        <p>Community workshops on climate change, renewable energy, and sustainable agriculture practices.</p>
+                        <div class="project-stats">
+                            <span><i class="fas fa-calendar"></i> 24 workshops</span>
+                            <span><i class="fas fa-users"></i> 800 participants</span>
+                        </div>
+                        <button class="btn btn-primary read-more-btn" data-project="climate">Read More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Cambodia Green Campaign</h4>
+                    <p>Building a sustainable future for Cambodia through community action and environmental education.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="green-tips.html">Green Tips</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get Involved</h4>
+                    <ul>
+                        <li><a href="contact.html">Volunteer</a></li>
+                        <li><a href="contact.html">Donate</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Phnom Penh, Cambodia</li>
+                        <li><i class="fas fa-phone"></i> +855 12 345 678</li>
+                        <li><i class="fas fa-envelope"></i> info@cambodiagreen.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cambodia Green Campaign. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/projects.js"></script>
+</body>
+</html>

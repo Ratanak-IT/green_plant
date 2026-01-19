@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Updates - Cambodia Green Campaign</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-leaf"></i>
+                <span>Cambodia Green</span>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="green-tips.html" class="nav-link">Green Tips</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="news.html" class="nav-link active">News</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>News & Updates</h1>
+            <p>Stay informed about our latest environmental initiatives</p>
+        </div>
+    </section>
+
+    <!-- News Filter -->
+    <section class="news-section">
+        <div class="container">
+            <div class="news-filter">
+                <label for="newsFilter">Filter by:</label>
+                <select id="newsFilter">
+                    <option value="all">All News</option>
+                    <option value="2026">2026</option>
+                    <option value="2025">2025</option>
+                    <option value="2024">2024</option>
+                </select>
+            </div>
+
+            <div class="news-grid" id="newsGrid">
+                <!-- Latest News - January 2026 -->
+                <article class="news-card latest-news scroll-animate" data-year="2026" data-month="1">
+                    <div class="news-badge">Latest</div>
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=800" alt="New tree planting initiative">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> January 15, 2026</span>
+                            <span><i class="fas fa-tag"></i> Tree-Planting</span>
+                        </div>
+                        <h2>Major Tree Planting Initiative Launches in Siem Reap</h2>
+                        <p class="news-excerpt">Cambodia Green Campaign announces ambitious plan to plant 10,000 trees around Angkor Archaeological Park in partnership with local communities and international organizations. This historic initiative aims to combat deforestation and preserve our UNESCO World Heritage site...</p>
+                        <div class="news-full-content">
+                            <p>The campaign kicked off this week with overwhelming support from volunteers across the country. Over 500 participants joined the inaugural planting event, setting a strong foundation for what promises to be one of the largest reforestation projects in Cambodia's history.</p>
+                            <p>"This is more than just planting trees," said campaign director Sokha Meng. "We're planting hope for future generations and demonstrating our commitment to environmental stewardship."</p>
+                            <p>The project will continue throughout 2026, with monthly planting events scheduled in different zones around the temple complex. Native species including dipterocarp, palm, and fruit trees have been selected to restore the area's natural ecosystem.</p>
+                        </div>
+                        <button class="btn btn-text read-more-news" data-expanded="false">
+                            Read More <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="news-card scroll-animate" data-year="2026" data-month="1">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?w=800" alt="Beach cleanup success">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> January 8, 2026</span>
+                            <span><i class="fas fa-tag"></i> Clean-Up</span>
+                        </div>
+                        <h2>Record-Breaking Coastal Cleanup in Sihanoukville</h2>
+                        <p class="news-excerpt">Our largest beach cleanup event yet saw 800 volunteers remove over 3 tons of plastic waste from Sihanoukville's coastline this weekend. The event highlighted the ongoing challenge of marine pollution...</p>
+                        <div class="news-full-content">
+                            <p>Volunteers worked tirelessly for six hours, covering 5 kilometers of beach. The waste collected included plastic bottles, fishing nets, food containers, and other debris that threatens marine life.</p>
+                            <p>Local businesses and restaurants have pledged to reduce single-use plastics following the cleanup, marking a significant step toward sustainable coastal tourism.</p>
+                        </div>
+                        <button class="btn btn-text read-more-news" data-expanded="false">
+                            Read More <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- December 2025 -->
+                <article class="news-card scroll-animate" data-year="2025" data-month="12">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800" alt="Green Schools graduation">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> December 20, 2025</span>
+                            <span><i class="fas fa-tag"></i> Education</span>
+                        </div>
+                        <h2>50 Schools Complete Green Schools Program</h2>
+                        <p class="news-excerpt">Celebrating a milestone achievement as 50 schools across Cambodia graduate from our comprehensive environmental education program, impacting over 10,000 students...</p>
+                        <div class="news-full-content">
+                            <p>The Green Schools Initiative has transformed environmental education in participating schools. Students learned about recycling, composting, water conservation, and sustainable living through hands-on projects.</p>
+                            <p>Many schools have established recycling programs, vegetable gardens, and student-led environmental clubs that will continue the mission long after program completion.</p>
+                        </div>
+                        <button class="btn btn-text read-more-news" data-expanded="false">
+                            Read More <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="news-card scroll-animate" data-year="2025" data-month="11">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=800" alt="Zero plastic markets">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> November 15, 2025</span>
+                            <span><i class="fas fa-tag"></i> Awareness</span>
+                        </div>
+                        <h2>Zero Plastic Markets Initiative Expands Nationwide</h2>
+                        <p class="news-excerpt">Following successful pilots in Phnom Penh, our Zero Plastic Markets program now operates in 15 markets across 8 provinces, helping vendors and customers embrace reusable alternatives...</p>
+                        <div class="news-full-content">
+                            <p>Market vendors have enthusiastically adopted the program, with many reporting cost savings from reduced plastic bag purchases. Customers bring their own bags or use biodegradable alternatives provided through the program.</p>
+                            <p>The initiative has prevented an estimated 500,000 plastic bags from entering the waste stream in its first six months.</p>
+                        </div>
+                        <button class="btn btn-text read-more-news" data-expanded="false">
+                            Read More <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- October 2025 -->
+                <article class="news-card scroll-animate" data-year="2025" data-month="10">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=800" alt="Mekong cleanup">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> October 28, 2025</span>
+                            <span><i class="fas fa-tag"></i> Clean-Up</span>
+                        </div>
+                        <h2>Mekong River Cleanup Reaches Major Milestone</h2>
+                        <p class="news-excerpt">One year into our Mekong River cleanup initiative, we've successfully removed 25 tons of waste while engaging 2,000 volunteers from riverside communities...</p>
+                        <div class="news-full-content">
+                            <p>The ongoing cleanup effort combines monthly organized events with continuous monitoring and waste collection by trained community teams. Floating barriers have been installed at key locations to intercept waste before it reaches the river.</p>
+                            <p>Water quality monitoring shows measurable improvements in tested sections, encouraging news for the millions who depend on the Mekong for their livelihoods.</p>
+                        </div>
+                        <button class="btn btn-text read-more-news" data-expanded="false">
+                            Read More <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="news-card scroll-animate" data-year="2025" data-month="9">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=800" alt="Partnership announcement">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> September 10, 2025</span>
+                            <span><i class="fas fa-tag"></i> Partnership</span>
+                        </div>
+                        <h2>New Partnership with International Conservation Groups</h2>
+                        <p class="news-excerpt">Cambodia Green Campaign partners with three international environmental organizations to expand conservation efforts and bring global expertise to local projects...</p>
+                        <div class="news-full-content">
+                            <p>The partnerships will provide technical support, funding, and volunteer exchange programs. International experts will work alongside local teams to implement best practices in reforestation, wildlife conservation, and sustainable development.</p>
+                            <p>"These partnerships amplify our impact while ensuring Cambodian leadership and community ownership remain central to all initiatives," noted campaign coordinator Lima Chea.</p>
+                        </div>
+                        <button class="btn btn-text read-more-news" data-expanded="false">
+                            Read More <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- 2024 News -->
+                <article class="news-card scroll-animate" data-year="2024" data-month="12">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=800" alt="Mangrove success">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> December 5, 2024</span>
+                            <span><i class="fas fa-tag"></i> Tree-Planting</span>
+                        </div>
+                        <h2>Mangrove Restoration Shows Promising Results</h2>
+                        <p class="news-excerpt">Two years after initial planting, our mangrove restoration project reports 85% survival rate and visible ecosystem recovery along the coast...</p>
+                        <div class="news-full-content">
+                            <p>Scientists monitoring the restored areas have documented increased fish populations and bird species returning to the mangrove forests. The young mangroves are already providing storm protection to coastal communities.</p>
+                            <p>Based on this success, the program will expand to additional coastal areas in 2025, with community training programs to ensure long-term sustainability.</p>
+                        </div>
+                        <button class="btn btn-text read-more-news" data-expanded="false">
+                            Read More <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="news-card scroll-animate" data-year="2024" data-month="8">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1517976487492-5750f3195933?w=800" alt="Campaign launch">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span><i class="fas fa-calendar"></i> August 20, 2024</span>
+                            <span><i class="fas fa-tag"></i> Milestone</span>
+                        </div>
+                        <h2>Cambodia Green Campaign Officially Launches</h2>
+                        <p class="news-excerpt">With support from hundreds of volunteers and partner organizations, Cambodia Green Campaign officially begins its mission to create a more sustainable future for our country...</p>
+                        <div class="news-full-content">
+                            <p>The launch event in Phnom Penh brought together environmental activists, government officials, business leaders, and community members united by a common vision of environmental conservation.</p>
+                            <p>"This is just the beginning," declared founder Dara Kong. "Together, we will show that Cambodia can lead the region in environmental protection while maintaining economic growth."</p>
+                        </div>
+                        <button class="btn btn-text read-more-news" data-expanded="false">
+                            Read More <i class="fas fa-chevron-down"></i>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Cambodia Green Campaign</h4>
+                    <p>Building a sustainable future for Cambodia through community action and environmental education.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="green-tips.html">Green Tips</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get Involved</h4>
+                    <ul>
+                        <li><a href="contact.html">Volunteer</a></li>
+                        <li><a href="contact.html">Donate</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Phnom Penh, Cambodia</li>
+                        <li><i class="fas fa-phone"></i> +855 12 345 678</li>
+                        <li><i class="fas fa-envelope"></i> info@cambodiagreen.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cambodia Green Campaign. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/news.js"></script>
+</body>
+</html>

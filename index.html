@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cambodia Green Campaign - Building a Sustainable Future</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-leaf"></i>
+                <span>Cambodia Green</span>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="green-tips.html" class="nav-link">Green Tips</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="news.html" class="nav-link">News</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Slideshow -->
+    <section class="hero" id="hero">
+        <div class="hero-slideshow">
+            <div class="hero-slide active" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=1600');">
+                <div class="hero-content">
+                    <h1 class="hero-title fade-in">Protect Our Green Cambodia</h1>
+                    <p class="hero-subtitle fade-in">Join the movement for a sustainable future</p>
+                    <div class="hero-buttons fade-in">
+                        <a href="contact.html" class="btn btn-primary">Join Campaign</a>
+                        <a href="contact.html#volunteer" class="btn btn-secondary">Volunteer Now</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=1600');">
+                <div class="hero-content">
+                    <h1 class="hero-title fade-in">Plant Trees, Save Lives</h1>
+                    <p class="hero-subtitle fade-in">Every tree makes a difference</p>
+                    <div class="hero-buttons fade-in">
+                        <a href="projects.html" class="btn btn-primary">View Projects</a>
+                        <a href="contact.html" class="btn btn-secondary">Get Involved</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=1600');">
+                <div class="hero-content">
+                    <h1 class="hero-title fade-in">Clean Environment, Healthy Life</h1>
+                    <p class="hero-subtitle fade-in">Together we can make Cambodia cleaner</p>
+                    <div class="hero-buttons fade-in">
+                        <a href="green-tips.html" class="btn btn-primary">Learn More</a>
+                        <a href="contact.html" class="btn btn-secondary">Support Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="hero-nav hero-prev" id="heroPrev"><i class="fas fa-chevron-left"></i></button>
+        <button class="hero-nav hero-next" id="heroNext"><i class="fas fa-chevron-right"></i></button>
+        <div class="hero-dots" id="heroDots"></div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card scroll-animate">
+                    <i class="fas fa-tree stat-icon"></i>
+                    <div class="stat-number" data-target="15000">0</div>
+                    <div class="stat-label">Trees Planted</div>
+                </div>
+                <div class="stat-card scroll-animate">
+                    <i class="fas fa-users stat-icon"></i>
+                    <div class="stat-number" data-target="5200">0</div>
+                    <div class="stat-label">Volunteers Joined</div>
+                </div>
+                <div class="stat-card scroll-animate">
+                    <i class="fas fa-calendar-check stat-icon"></i>
+                    <div class="stat-number" data-target="120">0</div>
+                    <div class="stat-label">Events Completed</div>
+                </div>
+                <div class="stat-card scroll-animate">
+                    <i class="fas fa-hands-helping stat-icon"></i>
+                    <div class="stat-number" data-target="45">0</div>
+                    <div class="stat-label">Partner Organizations</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <h2>About Our Campaign</h2>
+                <p>Working together for a greener, cleaner Cambodia</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-content scroll-animate slide-left">
+                    <h3>Our Mission</h3>
+                    <p>Cambodia Green Campaign is dedicated to protecting and restoring Cambodia's natural environment through community-driven initiatives. We believe that environmental conservation starts with education and collective action.</p>
+                    <p>Our programs focus on tree planting, waste reduction, environmental awareness, and sustainable living practices. Together with our volunteers and partners, we're creating lasting change for future generations.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Community-driven initiatives</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Sustainable impact</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Educational programs</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Nationwide reach</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image scroll-animate slide-right">
+                    <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=800" alt="Tree planting volunteers">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="featured-projects">
+        <div class="container">
+            <div class="section-header scroll-animate">
+                <h2>Featured Projects</h2>
+                <p>Explore our current environmental initiatives</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card scroll-animate">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?w=600" alt="Tree planting">
+                        <div class="project-badge">Tree-Planting</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Angkor Forest Revival</h3>
+                        <p>Restoring the forests around Angkor Wat with native tree species to preserve this UNESCO heritage site for future generations.</p>
+                        <a href="projects.html" class="btn btn-text">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-card scroll-animate">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?w=600" alt="Beach cleanup">
+                        <div class="project-badge">Clean-Up</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Coastal Clean Cambodia</h3>
+                        <p>Monthly beach and coastal cleanup events to protect marine life and keep our beautiful coastlines pristine.</p>
+                        <a href="projects.html" class="btn btn-text">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="project-card scroll-animate">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=600" alt="School education">
+                        <div class="project-badge">Awareness</div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Green Schools Initiative</h3>
+                        <p>Educational programs teaching students about environmental protection, recycling, and sustainable living practices.</p>
+                        <a href="projects.html" class="btn btn-text">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section scroll-animate">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Make a Difference?</h2>
+                <p>Join thousands of volunteers working to create a greener Cambodia</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-lg">Join Us Today</a>
+                    <a href="projects.html" class="btn btn-secondary btn-lg">View All Projects</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Share -->
+    <section class="social-section">
+        <div class="container">
+            <div class="social-content scroll-animate">
+                <h3>Share Our Mission</h3>
+                <p>Help spread awareness about environmental conservation</p>
+                <div class="social-buttons">
+                    <a href="https://facebook.com" target="_blank" class="social-btn facebook" title="Share on Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" class="social-btn twitter" title="Share on Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" class="social-btn instagram" title="Follow on Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://youtube.com" target="_blank" class="social-btn youtube" title="Subscribe on YouTube">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Cambodia Green Campaign</h4>
+                    <p>Building a sustainable future for Cambodia through community action and environmental education.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="green-tips.html">Green Tips</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get Involved</h4>
+                    <ul>
+                        <li><a href="contact.html">Volunteer</a></li>
+                        <li><a href="contact.html">Donate</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Phnom Penh, Cambodia</li>
+                        <li><i class="fas fa-phone"></i> +855 12 345 678</li>
+                        <li><i class="fas fa-envelope"></i> info@cambodiagreen.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cambodia Green Campaign. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Tips - Cambodia Green Campaign</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-leaf"></i>
+                <span>Cambodia Green</span>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="green-tips.html" class="nav-link active">Green Tips</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="news.html" class="nav-link">News</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Green Living Tips</h1>
+            <p>Simple ways to live more sustainably every day</p>
+        </div>
+    </section>
+
+    <!-- Green Tips Section -->
+    <section class="tips-section">
+        <div class="container">
+            <!-- Water Tips -->
+            <div class="tips-category" data-color="blue">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <div>
+                        <h2>Water Conservation</h2>
+                        <p>Save water, save life</p>
+                    </div>
+                </div>
+                
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Fix Leaking Faucets</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>A dripping faucet can waste up to 20 liters of water per day. Check all faucets regularly and repair leaks immediately. This simple action can save thousands of liters annually.</p>
+                            <button class="copy-tip-btn" data-tip="Fix leaking faucets to save up to 20 liters of water per day">
+                                <i class="fas fa-copy"></i> Copy Tip
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Take Shorter Showers</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Reduce your shower time by just 2 minutes to save approximately 40 liters of water per shower. Use a timer or play a 5-minute song to keep track.</p>
+                            <button class="copy-tip-btn" data-tip="Take shorter showers (5 minutes) to save 40 liters per shower">
+                                <i class="fas fa-copy"></i> Copy Tip
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Collect Rainwater</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Install rain barrels to collect rainwater for watering plants, cleaning outdoor areas, or washing vehicles. This reduces dependence on treated water for non-drinking purposes.</p>
+                            <button class="copy-tip-btn" data-tip="Collect rainwater for plants and outdoor cleaning">
+                                <i class="fas fa-copy"></i> Copy Tip
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Energy Tips -->
+            <div class="tips-category" data-color="yellow">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div>
+                        <h2>Energy Efficiency</h2>
+                        <p>Reduce consumption, save money</p>
+                    </div>
+                </div>
+                
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Switch to LED Bulbs</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>LED bulbs use 75% less energy than traditional incandescent bulbs and last 25 times longer. Replace all your bulbs gradually to reduce electricity bills and carbon footprint.</p>
+                            <button class="copy-tip-btn" data-tip="Switch to LED bulbs - they use 75% less energy and last 25x longer">
+                                <i class="fas fa-copy"></i> Copy Tip
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Unplug Electronics</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Electronics consume "phantom power" even when turned off. Unplug chargers, TVs, and appliances when not in use, or use power strips with switches for easy control.</p>
+                            <button class="copy-tip-btn" data-tip="Unplug electronics to eliminate phantom power consumption">
+                                <i class="fas fa-copy"></i> Copy Tip
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Use Natural Ventilation</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Open windows during cooler hours instead of using air conditioning. Plant trees for natural shade and use ceiling fans to circulate air efficiently.</p>
+                            <button class="copy-tip-btn" data-tip="Use natural ventilation and fans instead of AC when possible">
+                                <i class="fas fa-copy"></i> Copy Tip
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Solar Energy</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Consider installing solar panels or solar water heaters. Cambodia has abundant sunshine year-round, making solar energy a cost-effective renewable option.</p>
+                            <button class="copy-tip-btn" data-tip="Install solar panels to harness Cambodia's abundant sunshine">
+                                <i class="fas fa-copy"></i> Copy Tip
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Plastic Reduction Tips -->
+            <div class="tips-category" data-color="green">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <div>
+                        <h2>Plastic Reduction</h2>
+                        <p>Say no to single-use plastic</p>
+                    </div>
+                </div>
+                
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Bring Reusable Bags</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Always carry reusable shopping bags. Keep foldable bags in your car or purse. A single reusable bag can replace 1,000 plastic bags over its lifetime.</p>
+                            <button class="copy-tip-btn" data-tip="Bring reusable bags - one bag replaces 1,000 plastic bags">
+                                <i class="fas fa-copy"></i> Copy Tip
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Use Refillable Water Bottles</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Invest in a quality reusable water bottle. Install water filters at home instead of buying bottled water. This saves money and reduces plastic waste.</p>
+                            <button class="copy-tip-btn" data-tip="Use refillable water bottles and home water filters">
+                                <i class="fas fa-copy"></i> Copy Tip
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Choose Biodegradable Products</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Select products with minimal or biodegradable packaging. Support local markets where you can buy fresh produce without plastic wrapping.</p>
+                            <button class="copy-tip-btn" data-tip="Choose products with biodegradable packaging">
+                                <i class="fas fa-copy"></i> Copy Tip
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Refuse Plastic Straws</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Say no to plastic straws at restaurants and cafes. Carry reusable metal or bamboo straws if you need them. Most drinks don't require straws at all.</p>
+                            <button class="copy-tip-btn" data-tip="Refuse plastic straws - carry reusable alternatives">
+                                <i class="fas fa-copy"></i> Copy Tip
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Transportation Tips -->
+            <div class="tips-category" data-color="orange">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-bicycle"></i>
+                    </div>
+                    <div>
+                        <h2>Green Transportation</h2>
+                        <p>Move smarter, pollute less</p>
+                    </div>
+                </div>
+                
+                <div class="accordion">
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Bike or Walk Short Distances</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>For trips under 3km, consider biking or walking. It's healthier, saves fuel, and reduces air pollution. Cambodia's flat terrain makes cycling easy and enjoyable.</p>
+                            <button class="copy-tip-btn" data-tip="Bike or walk for trips under 3km - good for health and environment">
+                                <i class="fas fa-copy"></i> Copy Tip
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Carpool When Possible</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Share rides with coworkers or friends heading the same direction. Carpooling reduces traffic congestion, saves money on fuel, and lowers emissions.</p>
+                            <button class="copy-tip-btn" data-tip="Carpool to reduce traffic and emissions">
+                                <i class="fas fa-copy"></i> Copy Tip
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Maintain Your Vehicle</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Regular vehicle maintenance improves fuel efficiency. Check tire pressure monthly, change oil regularly, and service your engine as recommended.</p>
+                            <button class="copy-tip-btn" data-tip="Maintain your vehicle regularly for better fuel efficiency">
+                                <i class="fas fa-copy"></i> Copy Tip
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <button class="accordion-header">
+                            <span>Use Public Transportation</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="accordion-content">
+                            <p>Take buses or shared taxis when available. Public transportation significantly reduces per-person carbon emissions compared to individual vehicles.</p>
+                            <button class="copy-tip-btn" data-tip="Use public transportation to reduce carbon footprint">
+                                <i class="fas fa-copy"></i> Copy Tip
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Tip copied to clipboard!</span>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Cambodia Green Campaign</h4>
+                    <p>Building a sustainable future for Cambodia through community action and environmental education.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="green-tips.html">Green Tips</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get Involved</h4>
+                    <ul>
+                        <li><a href="contact.html">Volunteer</a></li>
+                        <li><a href="contact.html">Donate</a></li>
+                        <li><a href="news.html">News</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Phnom Penh, Cambodia</li>
+                        <li><i class="fas fa-phone"></i> +855 12 345 678</li>
+                        <li><i class="fas fa-envelope"></i> info@cambodiagreen.org</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Cambodia Green Campaign. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/green-tips.js"></script>
+</body>
+</html>
